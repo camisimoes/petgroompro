@@ -1,9 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/app_export.dart';
-import '../../../theme/app_theme.dart';
-import '../../../widgets/custom_icon_widget.dart';
-import '../../../widgets/custom_image_widget.dart';
 import '../../../widgets/status_badge_widget.dart';
 
 class Appointment {
@@ -15,8 +12,6 @@ class Appointment {
   final String status;
   final String serviceType;
   final double serviceValue;
-  final String petImageUrl;
-  final String petImageSemanticLabel;
 
   const Appointment({
     required this.petName,
@@ -27,8 +22,6 @@ class Appointment {
     required this.status,
     required this.serviceType,
     required this.serviceValue,
-    required this.petImageUrl,
-    required this.petImageSemanticLabel,
   });
 }
 
@@ -154,19 +147,6 @@ class _AppointmentCardWidgetState extends State<AppointmentCardWidget>
                   children: [
                     Row(
                       children: [
-                        // Pet image
-                        ClipRRect(
-                          borderRadius: BorderRadius.circular(10),
-                          child: CustomImageWidget(
-                            imageUrl: widget.appointment.petImageUrl,
-                            width: 56,
-                            height: 56,
-                            fit: BoxFit.cover,
-                            semanticLabel:
-                                widget.appointment.petImageSemanticLabel,
-                          ),
-                        ),
-                        const SizedBox(width: 12),
                         // Info
                         Expanded(
                           child: Column(

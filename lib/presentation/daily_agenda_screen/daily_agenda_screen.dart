@@ -442,29 +442,6 @@ class _AppointmentCard extends StatelessWidget {
             padding: const EdgeInsets.all(14),
             child: Row(
               children: [
-                // Pet photo
-                Container(
-                  width: 48,
-                  height: 48,
-                  decoration: BoxDecoration(
-                    color: AppTheme.secondaryContainer,
-                    borderRadius: BorderRadius.circular(24),
-                    image: pet?.photoUrl != null
-                        ? DecorationImage(
-                            image: NetworkImage(pet!.photoUrl!),
-                            fit: BoxFit.cover,
-                          )
-                        : null,
-                  ),
-                  child: pet?.photoUrl == null
-                      ? const Icon(
-                          Icons.pets,
-                          color: AppTheme.secondary,
-                          size: 22,
-                        )
-                      : null,
-                ),
-                const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
