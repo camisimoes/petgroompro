@@ -241,13 +241,7 @@ class _FinancialTab extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           // KPI grid
-          GridView.count(
-            crossAxisCount: 2,
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            crossAxisSpacing: 10,
-            mainAxisSpacing: 10,
-            childAspectRatio: 1.6,
+          Column(
             children: [
               _KpiCard(
                 label: 'Receita Bruta',
@@ -266,6 +260,12 @@ class _FinancialTab extends StatelessWidget {
                 value: 'R\$ ${cardFees.toStringAsFixed(2)}',
                 icon: Icons.credit_card_outlined,
                 color: AppTheme.warning,
+              ),
+              _KpiCard(
+                label: 'Despesas',
+                value: 'R\$ ${expenses.toStringAsFixed(2)}',
+                icon: Icons.receipt_long_outlined,
+                color: AppTheme.error,
               ),
               _KpiCard(
                 label: 'Saldo',
