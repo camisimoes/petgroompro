@@ -373,6 +373,7 @@ class _PackagesTab extends StatelessWidget {
                 ),
                 style: FilledButton.styleFrom(
                   backgroundColor: AppTheme.primary,
+                  foregroundColor: AppTheme.primaryDark,
                   padding: const EdgeInsets.symmetric(
                     horizontal: 12,
                     vertical: 8,
@@ -510,6 +511,7 @@ class _PackagesTab extends StatelessWidget {
                   },
                   style: FilledButton.styleFrom(
                     backgroundColor: AppTheme.primary,
+                    foregroundColor: AppTheme.primaryDark,
                   ),
                   child: Text(
                     'Adicionar Pacote',
@@ -718,7 +720,7 @@ class _AppointmentsTab extends StatelessWidget {
                     style: GoogleFonts.plusJakartaSans(
                       fontSize: 18,
                       fontWeight: FontWeight.w700,
-                      color: AppTheme.primary,
+                      color: AppTheme.primaryDark,
                     ),
                   ),
                   Text(
@@ -819,7 +821,7 @@ class _SectionCard extends StatelessWidget {
               style: GoogleFonts.plusJakartaSans(
                 fontSize: 13,
                 fontWeight: FontWeight.w700,
-                color: AppTheme.primary,
+                color: AppTheme.primaryDark,
               ),
             ),
           ),

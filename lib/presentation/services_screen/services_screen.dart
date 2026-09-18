@@ -182,21 +182,24 @@ class _ServicesScreenState extends State<ServicesScreen> {
                         ),
                       ),
                       const SizedBox(width: 8),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 2,
-                        ),
-                        decoration: BoxDecoration(
-                          color: AppTheme.secondaryContainer,
-                          borderRadius: BorderRadius.circular(10),
-                        ),
-                        child: Text(
-                          'Podem ser combinados com outros serviços',
-                          style: GoogleFonts.plusJakartaSans(
-                            fontSize: 10,
-                            color: AppTheme.warning,
-                            fontWeight: FontWeight.w500,
+                      Flexible(
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 8,
+                            vertical: 2,
+                          ),
+                          decoration: BoxDecoration(
+                            color: AppTheme.secondaryContainer,
+                            borderRadius: BorderRadius.circular(10),
+                          ),
+                          child: Text(
+                            'Podem ser combinados com outros serviços',
+                            style: GoogleFonts.plusJakartaSans(
+                              fontSize: 10,
+                              color: AppTheme.warning,
+                              fontWeight: FontWeight.w500,
+                            ),
+                            overflow: TextOverflow.visible,
                           ),
                         ),
                       ),
