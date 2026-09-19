@@ -2,12 +2,19 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:sizer/sizer.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+
 
 import '../core/app_export.dart';
 import '../widgets/custom_error_widget.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
+await Supabase.initialize(
+  url: 'https://jmgnckvnlnjvyjeqvubm.supabase.co',
+  publishableKey: 'sb_publishable_MEexHdpEYbeTaqukDNZ3RA_DaauA6ro',
+);
 
   bool hasShownError = false;
 
